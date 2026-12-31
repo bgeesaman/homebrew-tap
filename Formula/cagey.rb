@@ -1,8 +1,8 @@
 class Cagey < Formula
   desc "macOS Seatbelt sandbox and local credential proxy for CLI coding agents"
   homepage "https://bgeesaman.github.io/cagey/"
-  url "https://github.com/bgeesaman/cagey/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "bced208c91a7e8c7cad262b67cf96d3a530d59573b1ecb317c17d8d9bde7314e"
+  url "https://github.com/bgeesaman/cagey/archive/refs/tags/v0.3.1.tar.gz"
+  sha256 "109ba1cf6757a3a49cc6d91666c0ceaadf0908b895ce1c6a286c96f14acb3494"
   license "Apache-2.0"
   head "https://github.com/bgeesaman/cagey.git", branch: "main"
 
